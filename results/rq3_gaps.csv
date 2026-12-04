@@ -1,0 +1,4 @@
+attribute,recall_gap
+age_group,0.01
+race,0.109
+sex,0.032

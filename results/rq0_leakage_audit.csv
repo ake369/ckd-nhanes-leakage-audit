@@ -1,0 +1,10 @@
+model,inputs,macro_f1,weighted_kappa
+logreg,A markers only (leakage-free),0.512,0.537
+logreg,B + age and sex (no creatinine),0.557,0.63
+logreg,"C + age, sex and creatinine",0.956,0.964
+rf,A markers only (leakage-free),0.57,0.566
+rf,B + age and sex (no creatinine),0.626,0.654
+rf,"C + age, sex and creatinine",0.956,0.973
+lgbm,A markers only (leakage-free),0.572,0.55
+lgbm,B + age and sex (no creatinine),0.625,0.646
+lgbm,"C + age, sex and creatinine",0.989,0.996

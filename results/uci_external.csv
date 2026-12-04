@@ -1,0 +1,5 @@
+variables,model,nhanes_cv_auc,nhanes_lo,nhanes_hi,uci_external_auc,uci_lo,uci_hi,uci_internal_cv_auc,threshold,sensitivity,specificity
+4 shared markers,logreg,0.887,0.877,0.897,0.856,0.818,0.892,0.987,0.074,0.759,0.692
+4 shared markers,rf,0.865,0.853,0.877,0.825,0.783,0.864,0.991,0.089,0.75,0.705
++ age,logreg,0.927,0.92,0.933,0.873,0.84,0.905,0.988,0.069,0.737,0.842
++ age,rf,0.913,0.903,0.92,0.844,0.804,0.881,0.992,0.078,0.733,0.822

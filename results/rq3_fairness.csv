@@ -1,0 +1,12 @@
+attribute,group,n,macro_recall,macro_f1,weighted_kappa
+sex,Female,14086,0.58,0.577,0.585
+sex,Male,12892,0.611,0.58,0.543
+age_group,18-39,9372,0.545,0.466,0.195
+age_group,40-59,8292,0.554,0.531,0.331
+age_group,60+,9314,0.546,0.539,0.522
+race,Mexican American,3429,0.614,0.531,0.518
+race,Non-Hispanic Asian,3007,0.689,0.549,0.454
+race,Non-Hispanic Black,5355,0.58,0.605,0.615
+race,Non-Hispanic White,11211,0.603,0.58,0.578
+race,Other Hispanic,2819,0.592,0.534,0.494
+race,Other/Multiracial,1157,0.619,0.568,0.532
