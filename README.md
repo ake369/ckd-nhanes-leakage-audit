@@ -1,4 +1,4 @@
-# Leakage-aware analytics framework for multi-stage CKD classification (NHANES)
+# A Leakage-Aware Predictive Analytics Framework for Kidney Function Classification
 
 Code and data for: Anulo AA, Worku HS. "A leakage-aware analytics framework for
 multi-stage chronic kidney disease classification using NHANES." Submitted to
